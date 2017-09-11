@@ -1,5 +1,7 @@
 최종 업데이트: 2017-09-11
 
+> 링크가 깨졌거나 추가/수정할 사항이 있다면 issue로 남겨주시기 바랍니다.
+
 ## 지원하는 결제사의 목록 및 아임포트 샘플 위키
 - `inicis`: [KG이니시스](https://github.com/iamport/iamport-manual/blob/master/%EC%9D%B8%EC%A6%9D%EA%B2%B0%EC%A0%9C/sample/inicis.md)
 - `html5_inicis`: [KG이니시스(웹표준결제)](https://github.com/iamport/iamport-manual/blob/master/%EC%9D%B8%EC%A6%9D%EA%B2%B0%EC%A0%9C/sample/inicis.md)
