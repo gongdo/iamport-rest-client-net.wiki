@@ -47,4 +47,4 @@
 - `kcp`: `card`
 - `payco`: `card`
 - `naverco`: `card`
-- `kicc`: `card`
+- `kicc`: `card`, `trans`, `vbank`, `phone`
