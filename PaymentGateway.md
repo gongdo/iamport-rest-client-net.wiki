@@ -45,6 +45,6 @@
 - `danal_tpay`: `card`, `trans`, `vbank`
 - `paypal`: `card`
 - `kcp`: `card`
-- `payco`: `card`
+- `payco`: `card`, `trans`, `vbank`, `phone`
 - `naverco`: `card`
 - `kicc`: `card`, `trans`, `vbank`, `phone`
